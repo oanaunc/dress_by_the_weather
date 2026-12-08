@@ -54,6 +54,7 @@ android {
 }
 tasks.named("preBuild") { dependsOn(sharedArt) }
 dependencies {
+    constraints { implementation("androidx.fragment:fragment:1.9.1") }
     val composeBom = platform("androidx.compose:compose-bom:2025.10.00")
     implementation(composeBom); androidTestImplementation(composeBom)
     implementation("androidx.core:core-ktx:1.17.0")
